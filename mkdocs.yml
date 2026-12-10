@@ -34,6 +34,7 @@ nav:
   - Demo: demo.md
   - Support: SUPPORT.md
   - Contributing: CONTRIBUTING.md
+  - Maintenance: maintenance.md
   - Code of Conduct: CODE_OF_CONDUCT.md
   - Security Policies: SECURITY.md
   - License: LICENSE.md
