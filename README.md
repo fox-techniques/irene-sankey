@@ -1,6 +1,6 @@
 # IRENE-Sankey  
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-darkcyan)](https://pypi.org/project/irene-sankey/)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-darkcyan)](https://pypi.org/project/irene-sankey/)
 [![PyPI - Version](https://img.shields.io/pypi/v/irene-sankey?label=PyPI%20Version&color=green)](https://pypi.org/project/irene-sankey/)
 [![PyPI Downloads](https://static.pepy.tech/badge/irene-sankey)](https://pepy.tech/projects/irene-sankey)
 [![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](https://github.com/fox-techniques/irene-sankey/blob/main/LICENSE)
@@ -95,6 +95,18 @@ The core function in the **IRENE-Sankey** package is `traverse_sankey_flow`. By 
 
 
 ## Contribution
+
+For local development, install [uv](https://docs.astral.sh/uv/) and
+[Task](https://taskfile.dev/), then run:
+
+```bash
+task setup PYTHON=python3.12
+task validate
+```
+
+The project keeps its Poetry manifest and lockfile. Task runs Poetry through uv,
+so a separate Poetry installation is not needed. See the
+[maintenance guide](docs/maintenance.md) for dependency automation and activation.
 
 We welcome contributions! Visit our [Github](https://github.com/fox-techniques/irene-sankey) repository, and to contribute:
 

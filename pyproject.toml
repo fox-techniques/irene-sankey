@@ -13,19 +13,13 @@ packages = [{include = "irene_sankey"}]
 python = "^3.10"
 requests = "^2.32.3"
 plotly = "^5.24.1"
-pandas = [
-    {version = ">=1.5,<2.0", markers = "python_version < '3.10'"},
-    {version = ">=1.5", markers = "python_version >= '3.10'"}
-]
-numpy = [
-    {version = ">=1.24,<2.0", markers = "python_version < '3.10'"},
-    {version = ">=1.24", markers = "python_version >= '3.10'"}
-]
+pandas = ">=1.5,<3.0"
+numpy = ">=1.24,<3.0"
 mkdocs-material = "^9.5.43"
 polars = "^1.24.0"
 
-[tool.poetry.dev-dependencies]
-pytest = "^8.3.3"
+[tool.poetry.group.dev.dependencies]
+pytest = "^9.0.3"
 
 [tool.poetry.urls]
 "Homepage" = "https://github.com/fox-techniques/irene-sankey"

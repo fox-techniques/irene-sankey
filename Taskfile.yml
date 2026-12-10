@@ -1,0 +1,29 @@
+version: '3'
+
+vars:
+  PYTHON: python3
+  POETRY: uv tool run --from poetry==2.2.1 poetry
+
+env:
+  POETRY_VIRTUALENVS_IN_PROJECT: 'true'
+
+tasks:
+  setup:
+    desc: Create the project environment and install locked dependencies
+    cmds:
+      - '{{.POETRY}} env use "{{.PYTHON}}"'
+      - '{{.POETRY}} sync --no-interaction'
+
+  validate:
+    desc: Check the lockfile, run existing tests, and build the package and docs
+    cmds:
+      - '{{.POETRY}} check --lock'
+      - '{{.POETRY}} run pytest -q'
+      - '{{.POETRY}} build'
+      - '{{.POETRY}} run mkdocs build --strict'
+
+  update:
+    desc: Refresh dependencies within the declared ranges and validate them
+    cmds:
+      - '{{.POETRY}} update --no-interaction'
+      - task: validate
